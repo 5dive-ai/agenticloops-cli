@@ -1,6 +1,6 @@
 # agenticloops
 
-Install and run **agentic loops** — recurring AI agents defined in a single
+Install and run **agentic loops** — recurring agents defined in a single
 [`LOOP.md`](https://github.com/5dive-ai/loops/blob/main/SPEC.md) file: a trigger,
 a set of skills, and a prompt. One file defines it; any harness can run it.
 
